@@ -3,6 +3,13 @@
 
 # Changelog
 
+## Candidate 6.8 — 2026-11-28 (pending merge/readback)
+
+- Add Adaptive Resource Governance as a conditional, model-neutral portfolio overlay for recurring or overlapping consumers of a materially constrained shared pool. Preserve existing single-run behavior, per-run Budget Survivability and explicit Sprint activation.
+- Require a single acknowledged writer and canonical ledger reference; unknown, stale, uncomparable or cutover-pending evidence does not produce numeric headroom. Preserve existing route and acceptance vocabularies.
+- Add a deterministic pure reference model and synthetic regression suite; wire it into CI without adding tests to published ZIPs.
+- Update the Grok Bot adapter to 1.1 with conditional ARG mapping only; other adapter versions remain unchanged. No claims of verified telemetry, technical enforcement or savings are added.
+
 ## 6.7 — 2026-11-26
 
 - Preserve essential authorized evidence URLs as literal copyable locators in final reports transferred manually between surfaces; rich UI links alone are insufficient.

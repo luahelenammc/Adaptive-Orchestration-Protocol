@@ -1,12 +1,11 @@
 cff-version: 1.2.0
 message: >-
   Cite the Adaptive Orchestration Protocol source and preserve the applicable
-  license, author attribution and change notice. The current protocol version
-  is 6.7; independent repository promotion preserves its prior lineage.
-title: "Adaptive Orchestration Protocol"
+  license, author attribution and change notice. Version 6.8 is a candidate
+  pending merge and post-merge readback; 6.7 remains the current public release.
+title: "Adaptive Orchestration Protocol (Candidate 6.8)"
 type: software
-version: "6.7"
-date-released: 2026-11-26
+version: "6.8"
 authors:
   - given-names: "Lua Helena Moon"
     family-names: "Martins Cardoso"
@@ -20,8 +19,9 @@ abstract: >-
   Adaptive Orchestration Protocol is a model-neutral method for routing AI
   work across control roots, execution surfaces, capability, behavioral fit,
   decision commitment, effort and delegation while preserving continuity,
-  evidence, convergence and acceptance. It originated in Moon Source and is
-  independently versioned at 6.7.
+  evidence, convergence and acceptance. It originated in Moon Source. Candidate
+  version 6.8 is independently versioned and provides a conditional model-neutral
+  overlay for materially constrained shared-resource pools.
 keywords:
   - AI orchestration
   - execution routing
