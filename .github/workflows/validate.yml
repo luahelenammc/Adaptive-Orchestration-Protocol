@@ -22,5 +22,7 @@ jobs:
           python-version: "3.x"
       - name: Verify deterministic packages
         run: python scripts/build_packages.py --check
+      - name: Run pure ARG regression suite
+        run: python -m unittest discover -s tests -v
       - name: Validate source and distributions
         run: python scripts/validate.py

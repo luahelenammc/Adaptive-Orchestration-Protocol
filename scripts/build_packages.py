@@ -14,7 +14,11 @@ ADAPTERS = [
     "adapters/ADAPTIVE_ORCHESTRATION_GPT6_TERRA_ADAPTER.md",
     "adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md",
 ]
-MEMBERS = [CORE, *ADAPTERS]
+GOVERNANCE_DOCS = [
+    "docs/ADAPTIVE_RESOURCE_GOVERNANCE.md",
+    "docs/ARG_REGRESSION_DESIGN.md",
+]
+MEMBERS = [CORE, *ADAPTERS, *GOVERNANCE_DOCS]
 SKILL = "skills/moon-adaptive-orchestration/SKILL.md"
 COMPOSITE = "downloads/adaptive-orchestration-protocol.zip"
 SKILL_ZIP = "downloads/skills/moon-adaptive-orchestration.zip"
@@ -36,16 +40,18 @@ def skill_bytes() -> bytes:
     skill_path = ROOT/SKILL
     refs = {"references/ADAPTIVE_ORCHESTRATION_PROTOCOL.md": (ROOT/CORE).read_bytes()}
     refs.update({"references/"+name: (ROOT/name).read_bytes() for name in ADAPTERS})
+    refs.update({"references/"+name: (ROOT/name).read_bytes() for name in GOVERNANCE_DOCS})
     hashes = {name: hashlib.sha256(data).hexdigest() for name,data in refs.items()}
     provenance = {
         "source_repository": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol",
-        "source_version": "6.7",
+        "source_version": "6.8",
+        "release_status": "candidate_pending_merge_readback",
         "canonical_path": CORE,
         "included_reference_sha256": hashes,
         "creator": "Lua Helena Moon Martins Cardoso (Moon)",
         "ai_assisted_coauthor": "Áurion",
         "license": "CC-BY-4.0",
-        "transformation": "The bundled references are the canonical core and adapter bytes. The short skill frontend points to this repository as the source of truth.",
+        "transformation": "The bundled references are the canonical candidate core, adapters and linked governance documents. Relative docs/ links resolve within this offline reference bundle; the short skill frontend points to this repository as the source of truth.",
     }
     files = {
         "moon-adaptive-orchestration/SKILL.md": skill_path.read_bytes(),

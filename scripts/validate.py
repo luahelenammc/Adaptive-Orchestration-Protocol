@@ -8,14 +8,21 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 CORE="ADAPTIVE_ORCHESTRATION_PROTOCOL.md"
 ADAPTERS=["adapters/ADAPTIVE_ORCHESTRATION_ASTRA_ADAPTER.md","adapters/ADAPTIVE_ORCHESTRATION_GPT6_SOL_LUNA_ADAPTER.md","adapters/ADAPTIVE_ORCHESTRATION_GPT6_TERRA_ADAPTER.md","adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md"]
-MEMBERS=[CORE,*ADAPTERS]
-EXPECTED={CORE:"6.7",ADAPTERS[0]:"2.1",ADAPTERS[1]:"2.2",ADAPTERS[2]:"1.1",ADAPTERS[3]:"1.0"}
+GOVERNANCE_DOCS=["docs/ADAPTIVE_RESOURCE_GOVERNANCE.md","docs/ARG_REGRESSION_DESIGN.md"]
+MEMBERS=[CORE,*ADAPTERS,*GOVERNANCE_DOCS]
+EXPECTED={CORE:"6.8",ADAPTERS[0]:"2.1",ADAPTERS[1]:"2.2",ADAPTERS[2]:"1.1",ADAPTERS[3]:"1.1"}
 errors=[]
 def need(ok,msg):
  if not ok: errors.append(msg)
 core=(ROOT/CORE).read_text(encoding="utf-8")
 need("https://github.com/luahelenammc/Adaptive-Orchestration-Protocol" in core,"core canonical repository metadata missing")
-need("remains independently versioned at 6.7" in core,"stale independent version metadata")
+need("remains independently versioned at 6.8" in core,"stale independent version metadata")
+need("Candidate AOP 6.8 is pending merge and post-merge readback" in core,"candidate release status missing")
+need("AOP 6.7 remains the current public release" in core,"current public release baseline missing")
+need("Candidate Public Portable Edition" in core,"core edition is not identified as candidate")
+need("candidate pending merge/readback; AOP 6.7 remains the current public release" in core,"core release status is ambiguous")
+need("Use Adaptive Orchestration Protocol 6.8." in core,"attached-use version prompt is stale")
+need("Adaptive Orchestration Protocol 6.8 is the current public release" not in core,"candidate incorrectly claims public release")
 need("Adaptive Orchestration Protocol 6.3 is the current public release" not in core,"stale 6.3 current-release claim")
 need("Adaptive Orchestration remains independently versioned at 6.3" not in core,"stale 6.3 lifecycle claim")
 for path,version in EXPECTED.items():
@@ -25,21 +32,39 @@ for path,version in EXPECTED.items():
  need("MOON-SOURCE-PUBLIC-STAMP" not in text, f"Moon Source ownership stamp remains in standalone artifact: {path}")
 need("https://github.com/luahelenammc/Moon-Source/blob/main/portables/adaptive-orchestration/ADAPTIVE_ORCHESTRATION_PROTOCOL.md" not in core,"core points to old canonical path")
 need("### Copy-Safe Link Transport" in core and "final user-visible report" in core and "one per line" in core and "independently resolve relevant locators" in core,"copy-safe transport contract missing")
-need("Copy-Safe Link Transport" in (ROOT/"skills/moon-adaptive-orchestration/SKILL.md").read_text(encoding="utf-8"),"skill does not project copy-safe transport")
-need("moon-adaptive-orchestration" in (ROOT/"skills/moon-adaptive-orchestration/SKILL.md").read_text(encoding="utf-8"),"skill slug missing")
+need("### Adaptive Resource Governance (ARG) overlay" in core and "ledger_ref" in core and "free = max(0, R - M - O - C - S)" in core,"ARG core contract missing")
+need("DEFERRED_RESOURCE" in core and "ROUTED_PENDING" in core and "NO_SOURCE_DELTA" in core and "NO_ELIGIBLE_MISSION" in core,"ARG workflow contract missing")
+grok=(ROOT/ADAPTERS[3]).read_text(encoding="utf-8")
+need("### Conditional Adaptive Resource Governance mapping" in grok and "ledger_ref" in grok and "free = max(0, R - M - O - C - S)" in grok,"Grok conditional ARG mapping missing")
+provenance=json.loads((ROOT/"PROVENANCE.json").read_text(encoding="utf-8"))
+need(provenance["protocol_version"]==EXPECTED[CORE],"root provenance protocol version mismatch")
+need(provenance.get("release_status")=="candidate_pending_merge_readback","root provenance release status mismatch")
+need(provenance["adapter_versions"]["grok_bot"]==EXPECTED[ADAPTERS[3]],"root provenance Grok adapter version mismatch")
+citation=(ROOT/"CITATION.cff").read_text(encoding="utf-8")
+need('version: "6.8"' in citation and "candidate" in citation and "pending merge and post-merge readback" in citation,"citation candidate metadata mismatch")
+need("date-released:" not in citation,"candidate citation claims a release date")
+readme=(ROOT/"README.md").read_text(encoding="utf-8")
+need("Candidate release set (pending merge/readback)" in readme and "| [AOP core](ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | 6.8 candidate |" in readme,"README candidate version mismatch")
+need("| [Grok Bot adapter](adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md) | 1.1 candidate |" in readme,"README Grok adapter version mismatch")
+skill=(ROOT/"skills/moon-adaptive-orchestration/SKILL.md").read_text(encoding="utf-8")
+need("Copy-Safe Link Transport" in skill,"skill does not project copy-safe transport")
+need("Adaptive Resource Governance overlay" in skill and "canonical ledger" in skill,"skill does not project conditional ARG")
+need("moon-adaptive-orchestration" in skill,"skill slug missing")
 if (ROOT/"downloads/adaptive-orchestration-protocol.zip").exists():
  with zipfile.ZipFile(ROOT/"downloads/adaptive-orchestration-protocol.zip") as z:
   need(z.namelist()==sorted(MEMBERS),"composite ZIP member set/order differs from contract")
   for name in MEMBERS:
    need(z.read(name)==(ROOT/name).read_bytes(),f"composite ZIP bytes differ: {name}")
+  need("docs/ADAPTIVE_RESOURCE_GOVERNANCE.md" in z.namelist() and "docs/ARG_REGRESSION_DESIGN.md" in z.namelist(),"composite ZIP omits linked ARG documents")
 if (ROOT/"downloads/skills/moon-adaptive-orchestration.zip").exists():
  with zipfile.ZipFile(ROOT/"downloads/skills/moon-adaptive-orchestration.zip") as z:
   names=set(z.namelist())
   base="moon-adaptive-orchestration/"
-  required={base+"SKILL.md",base+"references/PROVENANCE.json",base+"LICENSE-CC-BY-4.0.txt",base+"references/ADAPTIVE_ORCHESTRATION_PROTOCOL.md",*(base+"references/"+p for p in ADAPTERS)}
+  required={base+"SKILL.md",base+"references/PROVENANCE.json",base+"LICENSE-CC-BY-4.0.txt",base+"references/ADAPTIVE_ORCHESTRATION_PROTOCOL.md",*(base+"references/"+p for p in ADAPTERS),*(base+"references/"+p for p in GOVERNANCE_DOCS)}
   need(required<=names,"skill ZIP is missing a declared reference, provenance or license")
   provenance=json.loads(z.read(base+"references/PROVENANCE.json"))
   need(provenance["source_version"]==EXPECTED[CORE],"skill provenance version mismatch")
+  need(provenance.get("release_status")=="candidate_pending_merge_readback","skill provenance release status mismatch")
   need(z.read(base+"SKILL.md")== (ROOT/"skills/moon-adaptive-orchestration/SKILL.md").read_bytes(),"skill frontend bytes differ")
   for path in MEMBERS:
    need(z.read(base+"references/"+path)==(ROOT/path).read_bytes(),f"skill reference bytes differ: {path}")

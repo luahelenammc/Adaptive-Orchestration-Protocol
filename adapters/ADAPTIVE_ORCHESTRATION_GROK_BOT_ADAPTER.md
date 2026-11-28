@@ -7,12 +7,12 @@
 
 ## Identity
 
-- **adapter version:** 1.0
-- **as of:** 2026-11-17
-- **parent:** [Adaptive Orchestration Protocol 6.5](../ADAPTIVE_ORCHESTRATION_PROTOCOL.md)
+- **adapter version:** 1.1
+- **as of:** 2026-11-28
+- **parent:** [Adaptive Orchestration Protocol 6.8 candidate, pending merge/readback](../ADAPTIVE_ORCHESTRATION_PROTOCOL.md)
 - **primary host:** xAI Grok Bot, a persistent computer-using agent with named Bots, shared tools, skills and routines
 - **secondary scope:** other persistent agents **only where equivalent capabilities have been observed**
-- **status:** public field-derived procedure, not a token-use benchmark
+- **status:** candidate field-derived procedure pending merge/readback; not a token-use benchmark
 - **authorship:** Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion
 - **origin:** a sanitized, single-day field note on Grok Bot token economy, 2026-11-17. No private project identifiers, account details, interests or personal exports are reproduced.
 
@@ -55,6 +55,32 @@ Evaluate candidates in this order, **subject to adequacy and observed cost**, no
 - **SCOPED_WRITE:** write the smallest authorized change to its actual source of truth. Prefer in-place, revision-safe edits or compact append-only events **only when the target is a ledger**. Do not accumulate endless patches inside a living source.
 - **READBACK:** inspect the changed section and its metadata/version after writing. A write call alone is not evidence of completion.
 - **PRE_EMISSION:** communicate concise verified outcomes; link to the durable artifact only when a real link exists. Record claim ceilings.
+
+### Conditional Adaptive Resource Governance mapping
+
+ARG is a model-neutral portfolio overlay on the existing Budget Survivability Gate. Apply it when recurring demand or multiple consumers share an evidenced finite pool and that constraint could materially affect feasible scope, timing or acceptance. Incidental or immaterial overlap stays outside ARG. Authorized oversight may request an audit-only pass; that request does not create demand, capacity, a grant or execution permission. Single-run work otherwise keeps the existing route.
+
+Use host facilities only when the current runtime exposes them and their source, pool and controls are authorized. Verify pool identity and epoch, the current accounting source, one acknowledged writer, revision, freshness, canonical `ledger_ref`, reset/cutover receipt, allocation partition and grant expiry. The run-local `portfolio_governance` object is a read-only snapshot/reference to the one canonical ledger; it is not a separate writer or grant surface. Only the acknowledged pool writer mutates that ledger. If required evidence or control is unavailable, mark the portfolio state `unknown`, `stale` or `cutover_pending` as supported, leave numeric availability unknown, and issue no new portfolio grant. Already-authorized work remains subject to the ordinary per-run gate.
+
+For current, comparable evidence in the same pool, epoch and unit:
+
+```text
+free = max(0, R - M - O - C - S)
+```
+
+`R` is net capacity after confirmed consumption; do not subtract that consumption again. `M` is the protected reserve, including any governed direct-human floor exactly once. `O` is overhead not already included in another term. `C` is acknowledged outstanding commitments, counting a grant once while it is granted or in flight. `S` is the separately evidenced uncertainty margin. Never mix units or carry unused capacity or grants across a reset/epoch. A proposal is not a commitment.
+
+Only the acknowledged writer may grant against the matching canonical ledger, epoch and revision. Use atomic compare-and-swap only when the host actually provides it. Otherwise, `cooperative_only` requires an acknowledged non-overlapping prepartition and disclosed freeze; the ceiling remains cooperative rather than technically enforced. During cutover, neither issuer grants until the successor acknowledges the closing receipt and reconciles open claims. An expired in-flight grant remains a liability until resolved; release requires scope-end or non-start evidence and a current resource readback.
+
+Keep ARG workflow labels separate from AOP route and acceptance outcomes:
+
+- `NO_SOURCE_DELTA` means an adequately checked source had no observed change. It is not AOP's `NO_DELTA` acceptance state and does not erase eligible backlog.
+- `NO_ELIGIBLE_MISSION` preserves deferred backlog and its re-entry condition. `PAUSED` remains paused until an authorized resume, regardless of new headroom, cadence, reset or source changes.
+- `DEFERRED_RESOURCE` means skipped without dispatch or grant; keep the work/source cursor at that item. At closure use `WAIT_OR_REQUIRE_ADDITIONAL_ALLOWANCE` if refresh or later allowance can reopen it, otherwise `BLOCKED_RESOURCE_CONDITION`.
+- `ROUTED_PENDING` begins only after a valid grant was dispatched and remains pending until the actual receiving executor returns a receipt. Keep the cursor unchanged; use `REROUTE_SURFACE` only when the execution surface changes.
+- Advance only after the receipt is integrated, verified and accepted under existing AOP outcomes. A required deferred item closes as `PARTIAL_NEW_EXECUTION_REQUIRED` when re-entry is available, or `BLOCKED_EXTERNAL_CONDITION` when no truthful route exists. ARG does not activate Sprint; if Sprint is independently active, use its existing deferred docket.
+
+Honor source-defined cadence and per-window limits as upper bounds, never targets. This mapping creates no scheduler, polling loop, routine, entitlement or reactivation trigger. No provider/account metrics, verified-telemetry claims, automatic-enforcement claims, or savings claims are made; actual host support must be checked in the current run.
 
 ## 4. Grok Bot-specific operating rules
 
@@ -123,7 +149,7 @@ No calibrated token ratios, channel multipliers, globally optimal cadence, repre
 
 ## Claim ceiling and attribution
 
-This adapter derives a provider-specific procedure from a sanitized field note and publicly documented Grok Bot affordances. It is not xAI-endorsed, a benchmark, an official rate card, a guarantee of token savings or proof of currently available features on any particular account. The model-neutral AOP 6.5 remains sovereign; this adapter governs only valid host-specific execution options.
+This adapter derives a provider-specific procedure from a sanitized field note and publicly documented Grok Bot affordances. It is not xAI-endorsed, a benchmark, an official rate card, a guarantee of token savings or proof of currently available features on any particular account. Candidate AOP 6.8 remains model-neutral and sovereign; it is pending merge/readback, while 6.7 remains the current public release. This adapter governs only valid host-specific execution options.
 
 ---
 
