@@ -9,6 +9,10 @@ Adaptive Orchestration Protocol (AOP) is a standalone, model-neutral method for 
 
 AOP originated in [Moon Source](https://github.com/luahelenammc/Moon-Source) and now has its own canonical source, version history, adapters and release packages. Moon Source remains a related interoperable project and an origin record; it does not control AOP releases. AOP is not an OpenAI policy, a model, a native feature or a promise that a runtime exposes particular tools.
 
+## Sister projects
+
+Part of a family of four independent public architectures: [Moon Source](https://github.com/luahelenammc/Moon-Source) (context and source governance) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (applied domain systems) · [PRISMA](https://github.com/luahelenammc/PRISMA) (adaptive perspectives and personas). [Explore the sister projects and how they relate to this repository](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
+
 ## First use
 
 Read the [canonical protocol](ADAPTIVE_ORCHESTRATION_PROTOCOL.md#first-use) before a task where routing choices matter. Give its instructions to the AI or compatible agent handling the work. The protocol uses only capabilities, tools, permissions and workers actually exposed by that environment; it does not create access to them.
