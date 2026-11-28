@@ -45,13 +45,13 @@ def skill_bytes() -> bytes:
     provenance = {
         "source_repository": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol",
         "source_version": "6.8",
-        "release_status": "candidate_pending_merge_readback",
+        "release_status": "current_public_release",
         "canonical_path": CORE,
         "included_reference_sha256": hashes,
         "creator": "Lua Helena Moon Martins Cardoso (Moon)",
         "ai_assisted_coauthor": "Áurion",
         "license": "CC-BY-4.0",
-        "transformation": "The bundled references are the canonical candidate core, adapters and linked governance documents. Relative docs/ links resolve within this offline reference bundle; the short skill frontend points to this repository as the source of truth.",
+        "transformation": "The bundled references are the canonical core, adapters and linked governance documents. Relative docs/ links resolve within this offline reference bundle; the short skill frontend points to this repository as the source of truth.",
     }
     files = {
         "moon-adaptive-orchestration/SKILL.md": skill_path.read_bytes(),

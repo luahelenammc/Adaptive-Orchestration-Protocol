@@ -3,7 +3,7 @@
 
 # Changelog
 
-## Candidate 6.8 — 2026-11-28 (pending merge/readback)
+## 6.8 — 2026-11-28
 
 - Add Adaptive Resource Governance as a conditional, model-neutral portfolio overlay for recurring or overlapping consumers of a materially constrained shared pool. Preserve existing single-run behavior, per-run Budget Survivability and explicit Sprint activation.
 - Require a single acknowledged writer and canonical ledger reference; unknown, stale, uncomparable or cutover-pending evidence does not produce numeric headroom. Preserve existing route and acceptance vocabularies.

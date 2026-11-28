@@ -5,7 +5,7 @@
 
 *Cross-surface execution routing and closure across Chat, Work and Codex*
 
-## Candidate Public Portable Edition · Version 6.8 (pending merge/readback)
+## Public Portable Edition · Version 6.8
 
 ## Meta
 
@@ -14,8 +14,8 @@
 - **Moon Source public surface:** https://www.luahelena.com.br/moonsource/?lang=en
 - **professional context:** https://www.luahelena.com.br/ia/?lang=en
 - **website mirror:** https://www.luahelena.com.br/moonsource/downloads/ADAPTIVE_ORCHESTRATION_PROTOCOL.md
-- **public boundary:** candidate standalone protocol pending merge/readback; product and model calibration is date-sensitive and subordinate to the adapter boundary below; this document does not imply that the native adaptive-orchestration Personal Skill is installed
-- **status:** candidate pending merge/readback; AOP 6.7 remains the current public release
+- **public boundary:** standalone protocol; product and model calibration is date-sensitive and subordinate to the adapter boundary below; this document does not imply that the native adaptive-orchestration Personal Skill is installed
+- **status:** current public portable protocol
 - **version:** 6.8
 - **language:** English
 - **protocol semantics as of:** 2026-11-28
@@ -24,7 +24,7 @@
 - **primary implementation:** surface-neutral control-root routing across ChatGPT Chat, Work and Codex, where available
 - **Codex boundary:** optional execution capability; never assumed installed, enabled, available or desired
 - **governed dimensions:** execution profile, object geometry, control surface/root, execution surface/harness, root capability tier/model, behavioral fit, commitment geometry, reasoning effort, continuity/locality, delegation topology, execution envelope, operation mode, sprint envelope, budget survival, distillation, bounded exhaustiveness, auditable decision trace, model strategy adapter boundary, return closure and claim ceiling
-- **candidate supersedes:** Adaptive Orchestration Protocol 6.7; version 6.8 preserves the existing routing laws and adds conditional Adaptive Resource Governance alongside copy-safe transport of essential evidence locators.
+- **supersedes:** Adaptive Orchestration Protocol 6.7; version 6.8 preserves the existing routing laws and adds conditional Adaptive Resource Governance alongside copy-safe transport of essential evidence locators.
 - **MSL dependency:** Moon Source Language 5.1; the protocol remains independently versioned at 6.8.
 - **license:** CC BY 4.0; see [LICENSING.md](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/LICENSING.md)
 - **license URL:** https://creativecommons.org/licenses/by/4.0/
@@ -34,7 +34,7 @@
 
 ## Canonical identity and compatibility
 
-Until candidate 6.8 completes merge and post-merge readback, AOP 6.7 remains the current public semantic authority. This candidate retains the established AOP lineage: former names were Chat–Work Routing Protocol, Chat–Work Router and Chat–Work. The old registry id chat-work-routing, Personal Skill slug chat-work-router, GitHub directory, adapter paths, package path and website mirror remain compatibility routes that point to the canonical protocol. The 2026-09-27 identity migration itself did not create a semantic release: at that migration checkpoint the core remained 6.1, Astra was 1.6 and GPT-6 Sol/Luna was 1.3. Versions 6.2 and 6.3 are later semantic updates and do not retroactively change that lineage.
+Adaptive Orchestration Protocol is the sole current semantic authority. Its former names were Chat–Work Routing Protocol, Chat–Work Router and Chat–Work. The old registry id chat-work-routing, Personal Skill slug chat-work-router, GitHub directory, adapter paths, package path and website mirror remain compatibility routes that point to the canonical protocol. The 2026-09-27 identity migration itself did not create a semantic release: at that migration checkpoint the core remained 6.1, Astra was 1.6 and GPT-6 Sol/Luna was 1.3. Versions 6.2 and 6.3 are later semantic updates and do not retroactively change that lineage.
 
 ## Skeleton
 
@@ -124,7 +124,7 @@ The stable sentence is:
 
 > **The active control root understands, decomposes, routes and converges. Execution surfaces and delegated workers perform the work appropriate to their capabilities and authority. Cheap sufficient workers absorb reducible bulk; stronger or differently fitted executors receive only the irreducible execution, judgment or commitment delta. The designated root verifies and integrates; the human retains any decision or authority that requires the human.**
 
-The V4 line established tri-surface routing and object geometry. The later 4.x releases added distillation, connector-aware source transport, bounded exhaustiveness, calibrated frontier economics and auditable Decision Trace. V5.0 added optional Sprint Mode; V5.1 added model-specific strategy adapters; V5.2 added the GPT-6 Sol/Luna executor calibration and separated semantic tiers from named-model identity. V6.0 changed the routing unit itself by making delegation topology first-class. V6.1 completed that rebase at the surface layer: capability differences no longer imply either a human-operated model handoff or a ritual return to Chat when a competent current root can execute, delegate, converge and close internally. V6.2 adds Behavioral Fit as a separate routing constraint so a cognitively sufficient model can be side-routed when its observable execution behavior misses the task's acceptance boundary. V6.3 adds Commitment Geometry so a solution-defining choice can be probed, explored or routed to a suitable decision-maker before dependent work scales. V6.4 updates Chat model-availability calibration after the 2026-10-07 GPT-6 rollout without changing those routing laws. V6.5 distinguishes phase placement, protects resolved intent and strengthens evidence-bearing acceptance. V6.6 extends Behavioral Fit to collaboration at the control root, accounts for avoidable human rework, and makes behavioral calibration conditional and revisable. V6.7 adds copy-safe link transport and receiving-root verification for manual cross-surface continuity. Candidate V6.8 adds conditional, model-neutral portfolio governance for materially constrained shared pools while preserving single-run routing and the explicit Sprint gate; it is pending merge and post-merge readback.
+The V4 line established tri-surface routing and object geometry. The later 4.x releases added distillation, connector-aware source transport, bounded exhaustiveness, calibrated frontier economics and auditable Decision Trace. V5.0 added optional Sprint Mode; V5.1 added model-specific strategy adapters; V5.2 added the GPT-6 Sol/Luna executor calibration and separated semantic tiers from named-model identity. V6.0 changed the routing unit itself by making delegation topology first-class. V6.1 completed that rebase at the surface layer: capability differences no longer imply either a human-operated model handoff or a ritual return to Chat when a competent current root can execute, delegate, converge and close internally. V6.2 adds Behavioral Fit as a separate routing constraint so a cognitively sufficient model can be side-routed when its observable execution behavior misses the task's acceptance boundary. V6.3 adds Commitment Geometry so a solution-defining choice can be probed, explored or routed to a suitable decision-maker before dependent work scales. V6.4 updates Chat model-availability calibration after the 2026-10-07 GPT-6 rollout without changing those routing laws. V6.5 distinguishes phase placement, protects resolved intent and strengthens evidence-bearing acceptance. V6.6 extends Behavioral Fit to collaboration at the control root, accounts for avoidable human rework, and makes behavioral calibration conditional and revisable. V6.7 adds copy-safe link transport and receiving-root verification for manual cross-surface continuity. V6.8 adds conditional, model-neutral portfolio governance for materially constrained shared pools while preserving single-run routing and the explicit Sprint gate.
 
 > **Escalate only the irreducible execution, judgment or commitment delta; return only the decision-bearing delta.**
 
@@ -1789,7 +1789,7 @@ The smallest unresolved delta determines re-entry. A Sprint overlay does not car
 
 ## 22. Lifecycle and succession
 
-- Candidate AOP 6.8 is pending merge and post-merge readback; AOP 6.7 remains the current public release;
+- Adaptive Orchestration Protocol 6.8 is the current public release;
 - 6.5 remains recoverable through Git history and records phase placement, intent preservation and evidence-bearing acceptance;
 - 6.3 supersedes 6.2 by adding Commitment Geometry while preserving the Behavioral Fit constraint from 6.2, the surface continuity/control-root neutrality from 6.1 and the Delegation-First orchestration from 6.0;
 - 6.2 remains recoverable through Git history and records Behavioral Fit as a separate routing constraint;
@@ -1844,7 +1844,7 @@ The smallest unresolved delta determines re-entry. A Sprint overlay does not car
 
 ## 24. Installation and use
 
-This candidate use prompt targets AOP 6.8, pending merge and post-merge readback. Until that completes, AOP 6.7 remains the current public release. Attach or paste this file into ChatGPT and say:
+Attach or paste this file into ChatGPT and say:
 
 > Use Adaptive Orchestration Protocol 6.8. Start in AUTO setup unless I provide a named Execution Profile. Treat the surface I am already using as the candidate control root. Preserve that root when it can complete and verify the objective; do not require Chat as the universal starting or return surface. Observe Chat, Work and Codex availability separately from enablement; Codex is optional and must not be assumed. Resolve control surface/root, execution surface/harness, root model/tier, behavioral fit, commitment geometry, reasoning effort and delegation topology as separate dimensions. Define the sovereign object in plain language and use the smallest topology that can complete and verify the delta. Before scaling work behind a materially open, costly-to-reverse solution choice, apply the Decision Commitment Gate; probe, branch, side-route or up-route only when it lowers total work to acceptance. Before asking me to switch surfaces, try direct completion, available tools, internal delegation and bounded cross-surface execution with the current root retained. Show a compact Route Card for non-trivial work. Run Budget Survivability before expensive sustained work, frontier execution or physical fanout. Use Context Diet, checkpoints and transport capsules. Route execution, judgment and commitment independently; escalate only the irreducible delta and return only decision-bearing evidence. Apply the optional ARG overlay only when recurring demand or multiple consumers share an evidenced finite pool whose constraint could materially affect scope, timing or acceptance, or when authorized oversight requests an audit. Require a single acknowledged writer and canonical ledger reference; unknown or stale values do not create numeric headroom. Preserve single-run behavior and the explicit Sprint gate. When source-backed work is involved, preserve authority, freshness, mutation scope, readback and fallback. After material executor return, perform Control-Root Postflight and independently refresh state before accepting or re-entering the route. Use the named Chat–Work Loop Profile only when Chat continuity is preferred or explicitly requested.
 

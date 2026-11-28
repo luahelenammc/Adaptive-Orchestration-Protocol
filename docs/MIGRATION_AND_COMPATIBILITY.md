@@ -7,7 +7,7 @@
 
 This repository is the sole current semantic and release authority for AOP. Its 6.4 body and four subordinate adapters were transplanted from Moon Source commit [`6ec5d7910b561b392b114a1c7b64695a41e4716a`](https://github.com/luahelenammc/Moon-Source/commit/6ec5d7910b561b392b114a1c7b64695a41e4716a). The migration preserves AOP's existing version family; it is not a rewrite to 7.0 or a reset to 1.0. The original Git history remains in Moon Source. This repository records a source snapshot and links to that history instead of claiming a rewritten path history.
 
-The destination snapshot retains the exact five operational artifacts in the composite package. Source SHA-256 values and legacy package hashes are recorded in the machine-readable [PROVENANCE.json](../PROVENANCE.json).
+The destination snapshot retains the exact seven operational artifacts in the composite package: the core, four adapters and two ARG documents. Source SHA-256 values and legacy package hashes are recorded in the machine-readable [PROVENANCE.json](../PROVENANCE.json).
 
 ## Legacy route contract
 
@@ -15,7 +15,7 @@ The destination snapshot retains the exact five operational artifacts in the com
 |---|---|---|
 | Moon Source `portables/adaptive-orchestration/**` body, adapters and README | Human-readable moved-to pointer; path remains available | This repository's README, core and matching adapter |
 | Moon Source `portables/chat-work/**`, `docs/CHAT_WORK_ASTRA_ADAPTER.md` | Human-readable succession pointer | AOP core and adapters |
-| Moon Source `downloads/adaptive-orchestration-protocol.zip` and `chat-work-routing-protocol.zip` | Functional ZIP mirrors, rebuilt/verified from this repository; same five-member payload | [Composite ZIP](../downloads/adaptive-orchestration-protocol.zip) |
+| Moon Source `downloads/adaptive-orchestration-protocol.zip` and `chat-work-routing-protocol.zip` | Functional ZIP mirrors, rebuilt/verified from this repository; same seven-member payload | [Composite ZIP](../downloads/adaptive-orchestration-protocol.zip) |
 | Moon Source `downloads/skills/source/moon-adaptive-orchestration/SKILL.md` | Pointer to the maintained skill source | [Skill source](../skills/moon-adaptive-orchestration/SKILL.md) |
 | Moon Source `downloads/skills/moon-adaptive-orchestration.zip` | Functional compatibility copy while legacy consumers exist | [Skill ZIP](../downloads/skills/moon-adaptive-orchestration.zip) |
 | LUAHELENA `moonsource/downloads/ADAPTIVE_ORCHESTRATION_PROTOCOL.md` | Exact-byte convenience mirror of the current core; it is not an HTTP redirect | [Canonical core](../ADAPTIVE_ORCHESTRATION_PROTOCOL.md) |

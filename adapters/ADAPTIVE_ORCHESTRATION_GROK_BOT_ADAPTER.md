@@ -9,10 +9,10 @@
 
 - **adapter version:** 1.1
 - **as of:** 2026-11-28
-- **parent:** [Adaptive Orchestration Protocol 6.8 candidate, pending merge/readback](../ADAPTIVE_ORCHESTRATION_PROTOCOL.md)
+- **parent:** [Adaptive Orchestration Protocol 6.8](../ADAPTIVE_ORCHESTRATION_PROTOCOL.md)
 - **primary host:** xAI Grok Bot, a persistent computer-using agent with named Bots, shared tools, skills and routines
 - **secondary scope:** other persistent agents **only where equivalent capabilities have been observed**
-- **status:** candidate field-derived procedure pending merge/readback; not a token-use benchmark
+- **status:** public field-derived procedure, not a token-use benchmark
 - **authorship:** Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion
 - **origin:** a sanitized, single-day field note on Grok Bot token economy, 2026-11-17. No private project identifiers, account details, interests or personal exports are reproduced.
 
@@ -149,7 +149,7 @@ No calibrated token ratios, channel multipliers, globally optimal cadence, repre
 
 ## Claim ceiling and attribution
 
-This adapter derives a provider-specific procedure from a sanitized field note and publicly documented Grok Bot affordances. It is not xAI-endorsed, a benchmark, an official rate card, a guarantee of token savings or proof of currently available features on any particular account. Candidate AOP 6.8 remains model-neutral and sovereign; it is pending merge/readback, while 6.7 remains the current public release. This adapter governs only valid host-specific execution options.
+This adapter derives a provider-specific procedure from a sanitized field note and publicly documented Grok Bot affordances. It is not xAI-endorsed, a benchmark, an official rate card, a guarantee of token savings or proof of currently available features on any particular account. The model-neutral AOP 6.8 remains sovereign; this adapter governs only valid host-specific execution options.
 
 ---
 
