@@ -9,9 +9,16 @@ Adaptive Orchestration Protocol (AOP) is a standalone, model-neutral method for 
 
 AOP originated in [Moon Source](https://github.com/luahelenammc/Moon-Source) and now has its own canonical source, version history, adapters and release packages. Moon Source remains a related interoperable project and an origin record; it does not control AOP releases. AOP is not an OpenAI policy, a model, a native feature or a promise that a runtime exposes particular tools.
 
-## Sister projects
+## 🌌 The Moon AI ecosystem
 
-Part of a family of four independent public architectures: [Moon Source](https://github.com/luahelenammc/Moon-Source) (context and source governance) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (applied domain systems) · [PRISMA](https://github.com/luahelenammc/PRISMA) (adaptive perspectives and personas). [Explore the sister projects and how they relate to this repository](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
+Four independent public architectures with complementary roles. Follow the path that fits your task; combine them selectively, without treating the family as a mandatory stack.
+
+- 🌙 **[Moon Source](https://github.com/luahelenammc/Moon-Source)** — context, source authority and continuity.
+- 🧭 **[Moon Cortex](https://github.com/luahelenammc/Moon-Cortex)** — applied domain systems for concrete needs.
+- ⚙️ **[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** — model-neutral orchestration across available models, tools and execution surfaces. **← You are here**
+- 🔮 **[PRISMA](https://github.com/luahelenammc/PRISMA)** — documentary reconstruction and clearly labeled perspective and persona exploration.
+
+[See how the four relate](ECOSYSTEM.md).
 
 <!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
 **New to the Moon AI ecosystem?** Use the [Personalized AI Setup Bootstrap](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md) for a clear introduction to the four architectures and recommendations grounded in your own available context.
