@@ -5,7 +5,7 @@
 
 **Five independently usable public architectures for human–AI collaboration, created by Lua Helena Moon Martins Cardoso (Moon).**
 
-You are in **AOP**, the project responsible for execution orchestration. Route work across available models, tools and workers; verify convergence. Its optional [Federated Agentic Governance organ](agentic/README.md) handles persistent and cross-runtime coordination when needed; it does not replace standalone AOP.
+You are in **AOP**, the project responsible for execution orchestration. Route work across available models, tools and workers; verify convergence. Its [agentic interface](agentic/README.md) retains resource governance and compatibility with Moon Agentic, which owns federated composition after matching origin succession markers; it does not replace standalone AOP.
 
 [Return to this repository's README](README.md) · [Full Federation Atlas](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md) · [Atlas em português](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.pt-BR.md)
 
@@ -17,7 +17,11 @@ You are in **AOP**, the project responsible for execution orchestration. Route w
 | [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) | Applied domain systems | Choose a domain method for finance, social support, probability, image or music. |
 | **[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (you are here)** | Execution orchestration | Route work across available models, tools and workers; verify convergence. |
 | [PRISMA](https://github.com/luahelenammc/PRISMA) | Adaptive perspectives and personas | Compare source-grounded perspectives, labeled simulations and structured disagreement. |
-| [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) | Federated agentic governance (foundation candidate) | Coordinate persistent agents and accountable cross-runtime returns. |
+| [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) | Federated agentic governance (release candidate) | Coordinate persistent agents and accountable cross-runtime returns. |
+
+## Related research
+
+The [research context of the public ecosystem](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md#research-context-and-public-papers) relates orchestration and resource governance to independent papers on human autonomy, public institutions and human time. See the [author's AI work](https://www.luahelena.com.br/ia/?lang=en#pesquisa). These connections inform research questions; they are not evidence of deployment or effectiveness.
 
 ## How the projects can work together
 
