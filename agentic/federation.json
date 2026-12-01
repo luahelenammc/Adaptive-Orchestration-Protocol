@@ -22,7 +22,7 @@
       "manifest_path": "agentic/federation.json",
       "schema_path": "agentic/contracts/mission-envelope.schema.json",
       "version": "1.0.0",
-      "sha256": "fbb3a4d9ed2fc226c7a5f5a84aa63152ad11003ff57da12f3884cfbaeffff1c7",
+      "sha256": "c9859e1df8f32e2aea61a94e35f08478880cb9661a190f988c2d785cc17c7bae",
       "authority": "read_only_reference"
     }
   ],

@@ -20,7 +20,7 @@ class FederationManifestTests(unittest.TestCase):
   ref=m["imports"][0]
   self.assertEqual(ref["authority"],"read_only_reference")
   self.assertEqual(ref["version"],"1.0.0")
-  self.assertEqual(ref["sha256"],"fbb3a4d9ed2fc226c7a5f5a84aa63152ad11003ff57da12f3884cfbaeffff1c7")
+  self.assertEqual(ref["sha256"],"c9859e1df8f32e2aea61a94e35f08478880cb9661a190f988c2d785cc17c7bae")
  def test_manifest_cannot_create_permission_or_trigger(self):
   m=json.loads((ROOT/"agentic/federation.json").read_text(encoding="utf-8"))
   self.assertNotIn("permissions",m)
