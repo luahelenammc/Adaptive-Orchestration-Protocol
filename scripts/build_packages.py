@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Build deterministic AOP composite and Agent Skill ZIP distributions."""
 from __future__ import annotations
-import argparse, hashlib, io, json, zipfile
+import argparse, binascii, hashlib, json, struct
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,20 +18,43 @@ GOVERNANCE_DOCS = [
     "docs/ADAPTIVE_RESOURCE_GOVERNANCE.md",
     "docs/ARG_REGRESSION_DESIGN.md",
 ]
-MEMBERS = [CORE, *ADAPTERS, *GOVERNANCE_DOCS]
+AGENTIC_FILES = [
+    "agentic/README.md",
+    "agentic/federation.json",
+    "agentic/DUAL_YIELD_GOVERNANCE.md",
+    "agentic/RESOURCE_CONTROLLER_AND_ROUTING.md",
+    "agentic/contracts/resource-grant.schema.json",
+    "agentic/examples/dual-yield/README.md",
+    "agentic/examples/dual-yield/synthetic-pool.json",
+]
+MEMBERS = [CORE, *ADAPTERS, *GOVERNANCE_DOCS, *AGENTIC_FILES]
 SKILL = "skills/moon-adaptive-orchestration/SKILL.md"
 COMPOSITE = "downloads/adaptive-orchestration-protocol.zip"
 SKILL_ZIP = "downloads/skills/moon-adaptive-orchestration.zip"
 
 def deterministic_zip(files: dict[str, bytes]) -> bytes:
-    out = io.BytesIO()
-    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for name, data in sorted(files.items()):
-            info = zipfile.ZipInfo(name, date_time=(2026, 1, 1, 0, 0, 0))
-            info.compress_type = zipfile.ZIP_DEFLATED
-            info.external_attr = 0o100644 << 16
-            z.writestr(info, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
-    return out.getvalue()
+    """Write a minimal ZIP_STORED archive with fixed headers across Python runtimes."""
+    local = bytearray()
+    central = bytearray()
+    dos_time, dos_date = 0, 0x21  # 1980-01-01 00:00:00, the ZIP epoch.
+    for name, data in sorted(files.items()):
+        filename = name.encode("ascii")
+        size = len(data)
+        crc = binascii.crc32(data) & 0xFFFFFFFF
+        offset = len(local)
+        local.extend(struct.pack("<I5H3I2H", 0x04034B50, 20, 0, 0, dos_time, dos_date,
+                                 crc, size, size, len(filename), 0))
+        local.extend(filename)
+        local.extend(data)
+        central.extend(struct.pack("<I6H3I5H2I", 0x02014B50, 0x0314, 20, 0, 0,
+                                   dos_time, dos_date, crc, size, size, len(filename),
+                                   0, 0, 0, 0, 0o100644 << 16, offset))
+        central.extend(filename)
+    central_offset = len(local)
+    local.extend(central)
+    local.extend(struct.pack("<I4H2IH", 0x06054B50, 0, 0, len(files), len(files),
+                             len(central), central_offset, 0))
+    return bytes(local)
 
 def composite_bytes() -> bytes:
     return deterministic_zip({name: (ROOT/name).read_bytes() for name in MEMBERS})
@@ -41,17 +64,18 @@ def skill_bytes() -> bytes:
     refs = {"references/ADAPTIVE_ORCHESTRATION_PROTOCOL.md": (ROOT/CORE).read_bytes()}
     refs.update({"references/"+name: (ROOT/name).read_bytes() for name in ADAPTERS})
     refs.update({"references/"+name: (ROOT/name).read_bytes() for name in GOVERNANCE_DOCS})
+    refs.update({"references/"+name: (ROOT/name).read_bytes() for name in AGENTIC_FILES})
     hashes = {name: hashlib.sha256(data).hexdigest() for name,data in refs.items()}
     provenance = {
         "source_repository": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol",
-        "source_version": "6.8",
+        "source_version": "6.9",
         "release_status": "current_public_release",
         "canonical_path": CORE,
         "included_reference_sha256": hashes,
         "creator": "Lua Helena Moon Martins Cardoso (Moon)",
         "ai_assisted_coauthor": "Áurion",
         "license": "CC-BY-4.0",
-        "transformation": "The bundled references are the canonical core, adapters and linked governance documents. Relative docs/ links resolve within this offline reference bundle; the short skill frontend points to this repository as the source of truth.",
+        "transformation": "The bundled references are the canonical core, adapters, linked governance documents, and declared agentic references. Relative links resolve within this offline reference bundle; the short skill frontend points to this repository as the source of truth.",
     }
     files = {
         "moon-adaptive-orchestration/SKILL.md": skill_path.read_bytes(),
@@ -77,3 +101,4 @@ def main() -> None:
     print(("verified" if args.check else "built")+f" {len(outputs)} deterministic packages")
 
 if __name__ == "__main__": main()
+

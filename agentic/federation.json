@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "federated-agentic-governance",
+  "organ_id": "aop.agentic-orchestration",
+  "version": "1.0.0",
+  "contract_versions": [
+    "agentic-governance/1"
+  ],
+  "entrypoint": "agentic/README.md",
+  "exports": [
+    {
+      "id": "aop-resource-grant",
+      "path": "agentic/contracts/resource-grant.schema.json",
+      "version": "1.0.0",
+      "sha256": "34c991a338b444ee2df3eae98dff41c41a135dbc744d8f5c5ef0aaf656b00c61"
+    }
+  ],
+  "imports": [
+    {
+      "organ_id": "moon-source.agentic-continuity",
+      "repo": "luahelenammc/Moon-Source",
+      "manifest_path": "agentic/federation.json",
+      "schema_path": "agentic/contracts/mission-envelope.schema.json",
+      "version": "1.0.0",
+      "sha256": "c9859e1df8f32e2aea61a94e35f08478880cb9661a190f988c2d785cc17c7bae",
+      "authority": "read_only_reference"
+    }
+  ],
+  "optional_dependencies": [
+    "moon-source.agentic-continuity"
+  ],
+  "fallback": {
+    "peer_unavailable": "standalone_aop",
+    "contract_incompatible": "standalone_aop",
+    "federated_dependent_step": "blocked_until_peer_readback"
+  },
+  "canonical_source": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/agentic/federation.json",
+  "compatibility_status": "PARTIAL"
+}
+

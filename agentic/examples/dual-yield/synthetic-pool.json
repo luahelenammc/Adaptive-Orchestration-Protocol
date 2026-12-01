@@ -1,0 +1,35 @@
+{
+  "synthetic_only": true,
+  "pool": {
+    "pool_id": "pool-example",
+    "cycle_id": "cycle-example-07",
+    "writer_epoch": "writer-epoch-03",
+    "unit": "synthetic_units",
+    "status": "active",
+    "writer_acknowledged": true,
+    "write_control": "cooperative_only",
+    "prepartitioned_and_frozen": true,
+    "observed_at": "2030-01-01T10:00:00Z",
+    "fresh_for_seconds": 3600,
+    "net_capacity": 100,
+    "protected_reserve": 12,
+    "overhead": 8,
+    "outstanding_commitments": 55,
+    "uncertainty_margin": 5,
+    "reset_at": "2030-01-01T12:00:00Z"
+  },
+  "policy": { "regime": "HARVEST", "safe_ceiling": 10 },
+  "mission": {
+    "mission_id": "mission-example-001",
+    "scope_ref": "synthetic-scope-a",
+    "unit": "synthetic_units",
+    "amount": 6,
+    "estimated_duration_seconds": 1200,
+    "authorized": true,
+    "independent": true,
+    "eligible": true,
+    "paused": false,
+    "already_committed": false
+  }
+}
+

@@ -28,24 +28,28 @@ Four independent public architectures with complementary roles. Follow the path 
 
 Read the [canonical protocol](ADAPTIVE_ORCHESTRATION_PROTOCOL.md#first-use) before a task where routing choices matter. Give its instructions to the AI or compatible agent handling the work. The protocol uses only capabilities, tools, permissions and workers actually exposed by that environment; it does not create access to them.
 
-For straightforward work, the core asks for a proportional placement pass. For sustained or high-cost work, it keeps a competent control root, routes reducible bulk to sufficient available execution, tests uncertain behavior when acceptance depends on it, resolves high-leverage commitments before dependent work scales, and closes with evidence. Version 6.6 also evaluates collaborative fit of the control root and avoidable human rework, with conditional recovery from behavioral drift. See the [Collaborative Fit regression review](docs/COLLABORATIVE_FIT_REGRESSION_2026-11-24.md). Version 6.7 adds copy-safe link transport for manual cross-surface handoffs and evidence verification at postflight. Version 6.8 adds conditional, model-neutral portfolio governance for material shared-pool constraints while preserving single-run semantics and the explicit Sprint gate. The [full body](ADAPTIVE_ORCHESTRATION_PROTOCOL.md) defines the operative rules and claim limits.
+For straightforward work, the core asks for a proportional placement pass. For sustained or high-cost work, it keeps a competent control root, routes reducible bulk to sufficient available execution, tests uncertain behavior when acceptance depends on it, resolves high-leverage commitments before dependent work scales, and closes with evidence. Version 6.6 also evaluates collaborative fit of the control root and avoidable human rework, with conditional recovery from behavioral drift. See the [Collaborative Fit regression review](docs/COLLABORATIVE_FIT_REGRESSION_2026-11-24.md). Version 6.7 adds copy-safe link transport for manual cross-surface handoffs and evidence verification at postflight. Version 6.8 added conditional portfolio governance. Version 6.9 adds an optional, bounded agentic governance organ and Dual Yield reference while preserving single-run semantics and the explicit Sprint gate. The [full body](ADAPTIVE_ORCHESTRATION_PROTOCOL.md) defines the operative rules and claim limits.
 
 ## Current release set
 
 | Artifact | Version | Role |
 |---|---:|---|
-| [AOP core](ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | 6.8 | Sole semantic authority |
+| [AOP core](ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | 6.9 | Sole semantic authority |
 | [Astra adapter](adapters/ADAPTIVE_ORCHESTRATION_ASTRA_ADAPTER.md) | 2.1 | Optional strategy and dated model-family calibration |
 | [GPT-6 Sol/Luna adapter](adapters/ADAPTIVE_ORCHESTRATION_GPT6_SOL_LUNA_ADAPTER.md) | 2.2 | Dated executor, delegation and product-boundary calibration |
 | [GPT-6.1 Terra adapter](adapters/ADAPTIVE_ORCHESTRATION_GPT6_TERRA_ADAPTER.md) | 1.1 | Dated visual, computer-use and coding calibration |
-| [Grok Bot adapter](adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md) | 1.1 | Persistent-agent, source-freshness and conditional ARG mapping |
+| [Grok Bot adapter](adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md) | 1.2 | Persistent-agent, source-freshness, ARG and federated governance mapping |
 
 Adapters are optional and subordinate. The core remains usable without any model-specific adapter. Model, product, API, availability, pricing and allowance claims are dated evidence and must be rechecked when they could change a material route.
 
+## Optional agentic governance
+
+The [Federated Agentic Governance organ](agentic/README.md) adds bounded methods for persistent or cross-runtime coordination. AOP owns execution routing and economic grant semantics; Moon Source owns source continuity and transport. ARG and Dual Yield remain conditional. The current bilateral manifest is staged as PARTIAL until the peer schema is published and checked.
+
 ## Downloads
 
-- [Composite protocol ZIP](downloads/adaptive-orchestration-protocol.zip) contains the core, four adapters and two linked ARG documents.
-- [moon-adaptive-orchestration Agent Skill ZIP](downloads/skills/moon-adaptive-orchestration.zip) preserves the existing skill slug and includes the core, four adapters and both linked ARG documents for offline use. A source update does not install or replace a native skill automatically.
+- [Composite protocol ZIP](downloads/adaptive-orchestration-protocol.zip) contains the core, four adapters, two linked ARG documents, and essential agentic organ documentation and contracts.
+- [moon-adaptive-orchestration Agent Skill ZIP](downloads/skills/moon-adaptive-orchestration.zip) preserves the existing skill slug and includes the core, four adapters, both linked ARG documents, and essential agentic organ documentation and contracts for offline use. A source update does not install or replace a native skill automatically.
 - [Release and projection procedure](docs/RELEASE_AND_PROJECTIONS.md) describes package checks and downstream compatibility.
 
 The files above are generated from this repository. Their member lists, hashes, references and deterministic build are checked by the included scripts and CI workflow.
@@ -59,3 +63,4 @@ Protocol documentation, adapters and metadata are licensed under **CC BY 4.0**. 
 - [Professional context](https://www.luahelena.com.br/ia/?lang=en)
 - [Moon Source context](https://www.luahelena.com.br/moonsource/?lang=en)
 - [Moon Source repository](https://github.com/luahelenammc/Moon-Source)
+

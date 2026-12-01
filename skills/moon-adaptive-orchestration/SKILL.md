@@ -37,3 +37,9 @@ GPT-6.2 Sol is a released strong *initial candidate* for mainstream Work/Codex e
 Return a concise route when material and an evidence-based postflight. When a final report will be manually copied between surfaces and essential artifact/evidence URLs exist, apply Copy-Safe Link Transport: include verified, authorized literal URLs in a `text` fenced block in the final report, flag missing or unsafe locators, and verify them at postflight. Do not invent model controls, delegate when prohibited, treat product pricing as allowance, or turn a routing heuristic into a guarantee. Respect user authorization, source jurisdiction and privacy. If access, capability, source or permission is absent, report the limitation and return the smallest useful result; never claim a write or execution that was not observed. Separate source facts, inference and current state. Check the result against the canonical method's own QA and claims.
 
 Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion. Licensed under CC BY 4.0; see `LICENSE-CC-BY-4.0.txt` and `references/PROVENANCE.json`.
+
+
+## Optional Federated Agentic Governance
+
+When persistent or cross-runtime coordination materially helps, consult the bundled agentic references under references/agentic/. AOP owns routing and economic grants; Moon Source owns source continuity and transport envelopes. Dual Yield only produces an uncommitted proposal for the acknowledged canonical ARG writer. It creates no triggers, scheduler, background execution, permissions, or deployed fleet. Treat the staged federation manifest as PARTIAL until read-only peer verification succeeds.
+

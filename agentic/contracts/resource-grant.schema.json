@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/agentic/contracts/resource-grant.schema.json",
+  "title": "AOP resource grant request or reference",
+  "description": "A proposal or read-only reference to a grant in the canonical ARG ledger. This schema cannot issue, reserve, or authorize resources.",
+  "oneOf": [
+    { "$ref": "#/$defs/resourceRequest" },
+    { "$ref": "#/$defs/grantReference" }
+  ],
+  "$defs": {
+    "resourceRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contract", "message_id", "correlation_id", "pool_id", "cycle_id", "writer_epoch", "unit", "scope_ref", "proposed_amount", "requested_by", "status"],
+      "properties": {
+        "contract": { "const": "agentic-governance/1" },
+        "message_id": { "type": "string", "minLength": 1 },
+        "correlation_id": { "type": "string", "minLength": 1 },
+        "pool_id": { "type": "string", "minLength": 1 },
+        "cycle_id": { "type": "string", "minLength": 1 },
+        "writer_epoch": { "type": "string", "minLength": 1 },
+        "unit": { "type": "string", "minLength": 1 },
+        "scope_ref": { "type": "string", "minLength": 1 },
+        "proposed_amount": { "type": "number", "exclusiveMinimum": 0 },
+        "max_runs": { "type": "integer", "minimum": 1 },
+        "expires_at": { "type": ["string", "null"] },
+        "requested_by": { "type": "string", "minLength": 1 },
+        "status": { "const": "proposed" },
+        "ledger_ref": { "type": "string" },
+        "source_revision": { "type": "string" }
+      }
+    },
+    "grantReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contract", "grant_id", "pool_id", "cycle_id", "writer_epoch", "ledger_ref", "revision", "receiver", "scope_ref", "unit", "ceiling", "expires_at", "state"],
+      "properties": {
+        "contract": { "const": "agentic-governance/1" },
+        "grant_id": { "type": "string", "minLength": 1 },
+        "pool_id": { "type": "string", "minLength": 1 },
+        "cycle_id": { "type": "string", "minLength": 1 },
+        "writer_epoch": { "type": "string", "minLength": 1 },
+        "ledger_ref": { "type": "string", "minLength": 1 },
+        "revision": { "type": "integer", "minimum": 0 },
+        "receiver": { "type": "string", "minLength": 1 },
+        "scope_ref": { "type": "string", "minLength": 1 },
+        "unit": { "type": "string", "minLength": 1 },
+        "ceiling": { "type": ["number", "string"] },
+        "max_runs": { "type": "integer", "minimum": 1 },
+        "expires_at": { "type": ["string", "null"] },
+        "state": { "enum": ["granted", "in_flight", "consumed", "released", "expired"] },
+        "evidence_ref": { "type": "string" }
+      }
+    }
+  }
+}
+
