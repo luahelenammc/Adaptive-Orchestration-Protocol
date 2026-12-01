@@ -80,3 +80,9 @@ This document specifies behavioral regressions for Adaptive Resource Governance 
 5. A deferred or routed-pending item retains its cursor until a real receipt is integrated and accepted.
 6. Cadence caps or constrains work; it never generates demand, tasks, schedules, or automatic Sprint activation.
 7. Existing single-run behavior and AOP's established route and acceptance vocabularies remain intact.
+
+
+## Optional Dual Yield reference regressions
+
+The provider-free reference suite at tests/test_dual_yield.py covers bounded proposal generation, unknown/stale evidence rejection, writer ACK and cooperative freeze, separate cycle_id and writer_epoch, manual pause, empty queue, already-committed work, reset-window fit, and invalid accounting. These tests do not model host telemetry or issue grants. The existing ARG regression suite remains authoritative for ledger mutation and single-writer behavior.
+

@@ -135,3 +135,11 @@ An apparent reset is visible, but the old writer has not produced a closing rece
 ## Limits
 
 ARG is a coordination and evidence protocol, not a guarantee of quota visibility, exact forecasting, resource savings, improved acceptance, or distributed transaction safety. Its guarantees depend on a real shared ledger, an authoritative pool identity, a single writer, and truthful observations. Without those conditions, the safe result is a bounded qualitative route or an explicit unknown state. The protocol makes no account-specific, provider-cost, reset-schedule, or model-efficiency claim.
+
+
+## Optional Dual Yield extension
+
+The [Dual Yield governance method](../agentic/DUAL_YIELD_GOVERNANCE.md) is an optional proposal layer for eligible work that might otherwise expire unused. It does not change ARG applicability, the free-capacity equation, canonical ledger, writer authority, or per-run admission. The pure reference can decline or propose work, but only the acknowledged pool writer may issue a grant. Unknown/stale evidence, pending writer handoff, manual pause, or incomparable units block numeric proposals. A reset and writer-epoch change are separate events.
+
+The optional [Resource Controller and Cross-runtime Routing reference](../agentic/RESOURCE_CONTROLLER_AND_ROUTING.md) describes bounded roles; it is not a scheduler or provider integration.
+

@@ -24,5 +24,8 @@ jobs:
         run: python scripts/build_packages.py --check
       - name: Run pure ARG regression suite
         run: python -m unittest discover -s tests -v
+      - name: Verify local agentic federation contract (offline)
+        run: python scripts/check_agentic_federation.py
       - name: Validate source and distributions
         run: python scripts/validate.py
+

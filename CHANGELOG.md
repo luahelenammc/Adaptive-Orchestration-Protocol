@@ -3,6 +3,14 @@
 
 # Changelog
 
+## 6.9 — 2026-12-01
+
+- Add the optional Federated Agentic Governance organ and explicit AOP/Moon Source responsibility boundary.
+- Add an AOP-owned resource-request/grant-reference contract and deterministic Dual Yield proposal model that never mutates ARG ledger state.
+- Document bounded RGC duties, cross-runtime fallback, fleet projection, and staged PARTIAL peer compatibility; do not claim host integration, enforcement, or measured savings.
+- Update Grok Bot adapter to 1.2 and regenerate deterministic composite and skill packages with agentic references.
+
+
 ## 6.8 — 2026-11-28
 
 - Add Adaptive Resource Governance as a conditional, model-neutral portfolio overlay for recurring or overlapping consumers of a materially constrained shared pool. Preserve existing single-run behavior, per-run Budget Survivability and explicit Sprint activation.
@@ -70,3 +78,4 @@ This changelog follows the AOP lineage across its former Chat–Work identity. R
 - The Chat–Work family developed from the earlier cross-surface routing protocol through the 4.x and 5.x lines, adding context transport, capability economics, the Intelligence Distillation Ladder, Decision/Return Capsules, Sprint and Decision Sprint, and the subordinate adapter boundary.
 - AOP 6.0 established delegation topology as a first-class routing decision.
 - Earlier release detail and exact source commits remain available in the [Moon Source Git history](https://github.com/luahelenammc/Moon-Source/commits/main/portables/chat-work) and its [changelog](https://github.com/luahelenammc/Moon-Source/blob/main/CHANGELOG.md).
+

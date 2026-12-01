@@ -5,7 +5,7 @@
 
 **Four independent public architectures for human–AI collaboration, created by Lua Helena Moon Martins Cardoso (Moon).**
 
-You are in **AOP**, the project responsible for execution orchestration. Route work across available models, tools and workers; verify convergence.
+You are in **AOP**, the project responsible for execution orchestration. Route work across available models, tools and workers; verify convergence. Its optional [Federated Agentic Governance organ](agentic/README.md) handles persistent and cross-runtime coordination when needed; it does not replace standalone AOP.
 
 [Return to this repository's README](README.md) · [Full Federation Atlas](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md) · [Atlas em português](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.pt-BR.md)
 
@@ -27,3 +27,4 @@ Each project is independently usable and owns its own method, public documentati
 The [Moon Cortex Federation Atlas](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md) maintains the shared discovery index and route-checking contract. This page is a local orientation surface, not a second registry or a copy of sibling methods.
 
 Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion. [Licensing](LICENSING.md) · [Professional context](https://www.luahelena.com.br/ia/?lang=en).
+

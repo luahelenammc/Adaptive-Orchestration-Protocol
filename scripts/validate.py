@@ -9,18 +9,19 @@ ROOT=Path(__file__).resolve().parents[1]
 CORE="ADAPTIVE_ORCHESTRATION_PROTOCOL.md"
 ADAPTERS=["adapters/ADAPTIVE_ORCHESTRATION_ASTRA_ADAPTER.md","adapters/ADAPTIVE_ORCHESTRATION_GPT6_SOL_LUNA_ADAPTER.md","adapters/ADAPTIVE_ORCHESTRATION_GPT6_TERRA_ADAPTER.md","adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md"]
 GOVERNANCE_DOCS=["docs/ADAPTIVE_RESOURCE_GOVERNANCE.md","docs/ARG_REGRESSION_DESIGN.md"]
-MEMBERS=[CORE,*ADAPTERS,*GOVERNANCE_DOCS]
-EXPECTED={CORE:"6.8",ADAPTERS[0]:"2.1",ADAPTERS[1]:"2.2",ADAPTERS[2]:"1.1",ADAPTERS[3]:"1.1"}
+AGENTIC_FILES=["agentic/README.md","agentic/federation.json","agentic/DUAL_YIELD_GOVERNANCE.md","agentic/RESOURCE_CONTROLLER_AND_ROUTING.md","agentic/contracts/resource-grant.schema.json","agentic/examples/dual-yield/README.md","agentic/examples/dual-yield/synthetic-pool.json"]
+MEMBERS=[CORE,*ADAPTERS,*GOVERNANCE_DOCS,*AGENTIC_FILES]
+EXPECTED={CORE:"6.9",ADAPTERS[0]:"2.1",ADAPTERS[1]:"2.2",ADAPTERS[2]:"1.1",ADAPTERS[3]:"1.2"}
 errors=[]
 def need(ok,msg):
  if not ok: errors.append(msg)
 core=(ROOT/CORE).read_text(encoding="utf-8")
 need("https://github.com/luahelenammc/Adaptive-Orchestration-Protocol" in core,"core canonical repository metadata missing")
-need("remains independently versioned at 6.8" in core,"stale independent version metadata")
-need("Adaptive Orchestration Protocol 6.8 is the current public release" in core,"current release pointer is stale")
-need("Public Portable Edition · Version 6.8" in core,"core release title mismatch")
+need("remains independently versioned at 6.9" in core,"stale independent version metadata")
+need("Adaptive Orchestration Protocol 6.9 is the current public release" in core,"current release pointer is stale")
+need("Public Portable Edition · Version 6.9" in core,"core release title mismatch")
 need("current public portable protocol" in core,"core release status is missing")
-need("Use Adaptive Orchestration Protocol 6.8." in core,"attached-use version prompt is stale")
+need("Use Adaptive Orchestration Protocol 6.9." in core,"attached-use version prompt is stale")
 need("pending merge/readback" not in core,"core retains candidate merge status")
 need("Adaptive Orchestration Protocol 6.3 is the current public release" not in core,"stale 6.3 current-release claim")
 need("Adaptive Orchestration remains independently versioned at 6.3" not in core,"stale 6.3 lifecycle claim")
@@ -40,11 +41,11 @@ need(provenance["protocol_version"]==EXPECTED[CORE],"root provenance protocol ve
 need(provenance.get("release_status")=="current_public_release","root provenance release status mismatch")
 need(provenance["adapter_versions"]["grok_bot"]==EXPECTED[ADAPTERS[3]],"root provenance Grok adapter version mismatch")
 citation=(ROOT/"CITATION.cff").read_text(encoding="utf-8")
-need('version: "6.8"' in citation and "date-released: 2026-11-28" in citation,"citation release metadata mismatch")
+need('version: "6.9"' in citation and "date-released: 2026-12-01" in citation,"citation release metadata mismatch")
 need("candidate" not in citation and "pending merge" not in citation,"citation retains candidate status")
 readme=(ROOT/"README.md").read_text(encoding="utf-8")
-need("## Current release set" in readme and "| [AOP core](ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | 6.8 |" in readme,"README core version mismatch")
-need("| [Grok Bot adapter](adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md) | 1.1 |" in readme,"README Grok adapter version mismatch")
+need("## Current release set" in readme and "| [AOP core](ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | 6.9 |" in readme,"README core version mismatch")
+need("| [Grok Bot adapter](adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md) | 1.2 |" in readme,"README Grok adapter version mismatch")
 need("Candidate version 6.8" not in readme and "pending merge" not in readme,"README retains candidate status")
 skill=(ROOT/"skills/moon-adaptive-orchestration/SKILL.md").read_text(encoding="utf-8")
 need("Copy-Safe Link Transport" in skill,"skill does not project copy-safe transport")
@@ -76,3 +77,14 @@ if errors:
  for err in errors: print("- "+err)
  raise SystemExit(1)
 print("AOP identity, versions, compatibility metadata, ZIP members and skill provenance validated")
+
+# Agentic contract staging is intentionally honest until the peer is on its default branch.
+manifest=json.loads((ROOT/"agentic/federation.json").read_text(encoding="utf-8"))
+need(manifest["project_id"]=="federated-agentic-governance","agentic project ID mismatch")
+need(manifest["organ_id"]=="aop.agentic-orchestration","agentic organ ID mismatch")
+need("agentic-governance/1" in manifest["contract_versions"],"agentic contract version mismatch")
+need(manifest["compatibility_status"]=="PARTIAL","unpublished peer must remain staged")
+need(manifest["imports"][0]["authority"]=="read_only_reference" and len(manifest["imports"][0]["sha256"])==64,"Source envelope must be a pinned read-only reference")
+for path in AGENTIC_FILES:
+    need((ROOT/path).is_file(),f"missing agentic package member: {path}")
+

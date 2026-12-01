@@ -17,7 +17,7 @@ python scripts/build_packages.py --check
 python scripts/validate.py
 ```
 
-The composite ZIP must contain exactly the core and four adapters in the documented archive paths. The skill ZIP keeps the `moon-adaptive-orchestration` slug, includes its declared references, source hashes, `PROVENANCE.json` and CC BY 4.0 text, and can be used for manual replacement. It does not install a native personal skill.
+The composite ZIP contains the core, four adapters, linked ARG references, and the essential agentic entrypoint, manifest, contract, method documents, and synthetic fixture in documented archive paths. The skill ZIP keeps the `moon-adaptive-orchestration` slug, includes its declared references, source hashes, `PROVENANCE.json` and CC BY 4.0 text, and can be used for manual replacement. It does not install a native personal skill.
 
 CI runs the same deterministic build check and validation. No workflow writes to Moon Source or the website. Release changes are promoted there through an independently reviewed PR and a readback receipt.
 
@@ -37,3 +37,7 @@ Moon Source's compatibility verifier consumes this repository's generated packag
 ## Recovery
 
 If a downstream projection fails, revert that repository's projection through a normal revert PR while preserving the AOP source release. Correct the canonical package first, then repeat the downstream comparison. Never overwrite a newer canonical artifact from a stale mirror or force-push rewritten history.
+
+
+The federation status remains PARTIAL until the reciprocal Moon Source manifest and transport schema are on its default branch and read-only verification confirms the declared version and digest. Cross-repository writes remain separate reviewed changes; no automatic synchronization is claimed.
+

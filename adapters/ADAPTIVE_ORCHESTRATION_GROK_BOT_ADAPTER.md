@@ -7,9 +7,9 @@
 
 ## Identity
 
-- **adapter version:** 1.1
-- **as of:** 2026-11-28
-- **parent:** [Adaptive Orchestration Protocol 6.8](../ADAPTIVE_ORCHESTRATION_PROTOCOL.md)
+- **adapter version:** 1.2
+- **as of:** 2026-12-01
+- **parent:** [Adaptive Orchestration Protocol 6.9](../ADAPTIVE_ORCHESTRATION_PROTOCOL.md)
 - **primary host:** xAI Grok Bot, a persistent computer-using agent with named Bots, shared tools, skills and routines
 - **secondary scope:** other persistent agents **only where equivalent capabilities have been observed**
 - **status:** public field-derived procedure, not a token-use benchmark
@@ -154,3 +154,13 @@ This adapter derives a provider-specific procedure from a sanitized field note a
 ---
 
 > **Adaptive Orchestration Protocol** · created by **Lua Helena Moon Martins Cardoso (Moon)**, with AI-assisted coauthorial development by **Áurion**. Originated in [Moon Source](https://github.com/luahelenammc/Moon-Source) and promoted to its independent canonical repository in 2026. Licensed under [CC BY 4.0](../LICENSES/CC-BY-4.0.txt). See [professional context](https://www.luahelena.com.br/ia/?lang=en) and [Moon Source context](https://www.luahelena.com.br/moonsource/?lang=en).
+
+
+### Federated agent governance mapping
+
+For persistent-agent work that shares a materially constrained finite pool, use the optional [Federated Agentic Governance organ](../agentic/README.md) and preserve ARG's canonical single-writer ledger. Dual Yield is only a bounded proposal aid; it must not create demand, wake paused routines, or issue its own grant. Apply RGC duties only under an explicit mandate and observed capabilities.
+
+Route across providers from current, authorized capability and user policy. Do not assume agents, chat, routines, tools, or providers share permissions, telemetry, limits, or triggers. A connector denial does not authorize bypass. A permitted fallback preserves source revision, accepted artifacts, attribution, and checkpoint, and produces a new route/receipt that prevents duplicate work. If access is unavailable, hold the dependent step.
+
+Fleet configuration projection requires authorized per-agent changes and individual readback. Report partial state honestly; installation does not demonstrate effectiveness or savings. AOP federation status is staged as PARTIAL / PEER_UNAVAILABLE until Moon Source's transport envelope and reciprocal manifest are public and checked. No automatic cross-repository write, polling, or host enforcement is claimed.
+
