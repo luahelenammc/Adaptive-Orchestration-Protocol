@@ -3,6 +3,8 @@
 
 # Federated Agentic Governance — AOP organ
 
+[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both are observed, the previous governing method remains in force. AOP retains its routing, ARG, Dual Yield, grant schema and economic ledger authority. The legacy fleet procedure remains an offline compatibility snapshot, not a competing current composition authority. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md).
+
 Federated Agentic Governance is a bounded, optional method for systems coordinating persistent or trigger-driven agents across authorized runtimes. It is not a new kernel, hosted service, scheduler, bot, or claim of persistent consciousness.
 
 This AOP organ owns execution orchestration: admission, route selection, economic grants, resource governance, and fallback decisions. The paired [Moon Source organ](https://github.com/luahelenammc/Moon-Source/tree/main/agentic) owns source authority, continuity packets, transport envelopes, registry metadata, checkpoints, return handling, and accountability. Both projects remain independently usable and independently released.

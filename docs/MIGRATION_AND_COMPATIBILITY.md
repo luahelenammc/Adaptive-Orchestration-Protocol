@@ -35,3 +35,7 @@ Origin commit: `6ec5d7910b561b392b114a1c7b64695a41e4716a`. Original core and ada
 - [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) is a sibling project and has no required AOP dependency.
 - Moon Source Language 5.1 remains an optional external conceptual/grammatical reference; AOP does not bundle it or require Moon Source to run.
 
+
+## Federated agentic successor candidate
+
+[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) is a separate repository for cross-organ composition. AOP retains its core, adapters, resource governance and grant schema. [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both are observed, the previous governing method remains in force. AOP retains its routing, ARG, Dual Yield, grant schema and economic ledger authority. The legacy fleet procedure remains an offline compatibility snapshot, not a competing current composition authority. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md). No core protocol or schema version bump follows from this migration; affected archives are regenerated.

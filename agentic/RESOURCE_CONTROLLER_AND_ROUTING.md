@@ -19,6 +19,8 @@ A fallback is permitted only when the target runtime and connector are actually 
 
 ## Fleet policy projection
 
+**Legacy compatibility snapshot.** [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both are observed, the previous governing method remains in force. AOP retains its routing, ARG, Dual Yield, grant schema and economic ledger authority. The legacy fleet procedure remains an offline compatibility snapshot, not a competing current composition authority. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md). [Current fleet rollout](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/ACCOUNTABILITY_AND_CONFIGURATION.md).
+
 A fleet rollout is proposed diff → authorized per-agent install on a real trigger → individual readback → reconciliation → bounded rollback if needed. Preserve each agent's mandate, manual pause, limits, window, recipient, data boundary, and unrelated settings. Paused routines are never awakened to consume capacity.
 
 Report DESIGNED, DISPATCHED, PARTIAL, or INSTALLED_VERIFIED as observed. Installation verified is separate from EFFECTIVENESS_UNVERIFIED or EFFECTIVENESS_OBSERVED. A config receipt does not prove that work ran, savings occurred, or a hard host limit exists.
