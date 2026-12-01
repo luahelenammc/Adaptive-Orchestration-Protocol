@@ -44,7 +44,7 @@ Adapters are optional and subordinate. The core remains usable without any model
 
 ## Optional agentic governance
 
-The [Federated Agentic Governance organ](agentic/README.md) adds bounded methods for persistent or cross-runtime coordination. AOP owns execution routing and economic grant semantics; Moon Source owns source continuity and transport. ARG and Dual Yield remain conditional. The current bilateral manifest is staged as PARTIAL until the peer schema is published and checked.
+The [Federated Agentic Governance organ](agentic/README.md) adds bounded methods for persistent or cross-runtime coordination. AOP owns execution routing and economic grant semantics; Moon Source owns source continuity and transport. ARG and Dual Yield remain conditional. The offline manifest is deliberately conservative (`PARTIAL`); the [published compatibility receipt](agentic/COMPATIBILITY_RECEIPT.md) records the verified release pair (`CONFIRMED`). Recheck live peers before a dependent federation action.
 
 ## Downloads
 
