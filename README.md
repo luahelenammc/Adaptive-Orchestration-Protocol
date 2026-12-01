@@ -7,21 +7,22 @@
 
 Adaptive Orchestration Protocol (AOP) is a standalone, model-neutral method for routing AI work. It separates the control root, execution surface, model capability, behavioral fit, decision commitment, reasoning effort and delegation topology. It preserves continuity, evidence, convergence and acceptance while minimizing total work to an accepted state.
 
-AOP originated in [Moon Source](https://github.com/luahelenammc/Moon-Source) and now has its own canonical source, version history, adapters and release packages. Moon Source remains a related interoperable project and an origin record; it does not control AOP releases. AOP is not an OpenAI policy, a model, a native feature or a promise that a runtime exposes particular tools.
+AOP originated in [Moon Source](https://github.com/luahelenammc/Moon-Source) and now has its own canonical source, version history, adapters and release packages. AOP is the operational orchestration architecture of the Moon Source Governance Architecture, alongside Moon Source (context and source governance) and Moon Agentic (federated agentic governance). Each retains its own release authority and independent usability. AOP is not an OpenAI policy, a model, a native feature or a promise that a runtime exposes particular tools.
 
 ## 🌌 The Moon AI ecosystem
 
-Four independent public architectures with complementary roles. Follow the path that fits your task; combine them selectively, without treating the family as a mandatory stack.
+Five independently usable public architectures with complementary roles. Moon Source, AOP and Moon Agentic form a closely integrated governance family. Follow the path that fits your task; combine them selectively, without treating the family as a mandatory stack.
 
 - 🌙 **[Moon Source](https://github.com/luahelenammc/Moon-Source)** — context, source authority and continuity.
 - 🧭 **[Moon Cortex](https://github.com/luahelenammc/Moon-Cortex)** — applied domain systems for concrete needs.
 - ⚙️ **[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** — model-neutral orchestration across available models, tools and execution surfaces. **← You are here**
+- 🕸️ **[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic)** — federated agentic governance (foundation candidate).
 - 🔮 **[PRISMA](https://github.com/luahelenammc/PRISMA)** — documentary reconstruction and clearly labeled perspective and persona exploration.
 
-[See how the four relate](ECOSYSTEM.md).
+[See how the five relate](ECOSYSTEM.md).
 
 <!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
-**New to the Moon AI ecosystem?** Use the [Personalized AI Setup Bootstrap](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md) for a clear introduction to the four architectures and recommendations grounded in your own available context.
+**New to the Moon AI ecosystem?** Use the [Personalized AI Setup Bootstrap](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md) for a clear introduction to the five architectures and recommendations grounded in your own available context.
 <!-- /MOON-AI-ECOSYSTEM-BOOTSTRAP -->
 
 ## First use
@@ -43,6 +44,8 @@ For straightforward work, the core asks for a proportional placement pass. For s
 Adapters are optional and subordinate. The core remains usable without any model-specific adapter. Model, product, API, availability, pricing and allowance claims are dated evidence and must be rechecked when they could change a material route.
 
 ## Optional agentic governance
+
+[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) is the validated foundation candidate for the shared fleet-composition method. The existing AOP organ, resource-grant schema, ARG, Dual Yield and packaged references remain in force until coordinated cutover; ordinary AOP does not depend on federation.
 
 The [Federated Agentic Governance organ](agentic/README.md) adds bounded methods for persistent or cross-runtime coordination. AOP owns execution routing and economic grant semantics; Moon Source owns source continuity and transport. ARG and Dual Yield remain conditional. The offline manifest is deliberately conservative (`PARTIAL`); the [published compatibility receipt](agentic/COMPATIBILITY_RECEIPT.md) records the verified release pair (`CONFIRMED`). Recheck live peers before a dependent federation action.
 

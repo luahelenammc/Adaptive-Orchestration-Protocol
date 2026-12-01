@@ -35,3 +35,7 @@ Origin commit: `6ec5d7910b561b392b114a1c7b64695a41e4716a`. Original core and ada
 - [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) is a sibling project and has no required AOP dependency.
 - Moon Source Language 5.1 remains an optional external conceptual/grammatical reference; AOP does not bundle it or require Moon Source to run.
 
+
+## Federated agentic successor candidate
+
+[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) is a separate repository for cross-organ composition. AOP retains its core, adapters, resource governance and grant schema. Until coordinated maintainer acceptance, existing agentic methods and package members remain authoritative. No semantic version bump, path removal or package replacement follows solely from this discovery update.
