@@ -1,0 +1,25 @@
+name: Stage reproducible succession packages
+on:
+  push:
+    branches: [architecture/moon-agentic-federation]
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build_packages.py
+      - run: |
+          python - <<'PY'
+          import base64,pathlib,hashlib
+          for path in ['downloads/adaptive-orchestration-protocol.zip','downloads/skills/moon-adaptive-orchestration.zip']:
+              raw=pathlib.Path(path).read_bytes(); data=base64.b64encode(raw).decode()
+              print('PACKAGE_BEGIN',path,hashlib.sha256(raw).hexdigest())
+              for i in range(0,len(data),4000): print('PACKAGE_CHUNK',data[i:i+4000])
+              print('PACKAGE_END',path)
+          print('STAGING_COMPLETE')
+          PY

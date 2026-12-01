@@ -35,6 +35,14 @@
     "federated_dependent_step": "blocked_until_peer_readback"
   },
   "canonical_source": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/agentic/federation.json",
-  "compatibility_status": "PARTIAL"
+  "compatibility_status": "PARTIAL",
+  "composition_succession": {
+    "id": "moon-agentic-composition-succession/1",
+    "authority": "moon-agentic.federation",
+    "repository": "luahelenammc/Moon-Agentic",
+    "manifest_path": "registry/federation.json",
+    "canonical_entry": "MOON_AGENTIC.md",
+    "activation": "both_origin_manifests_publish_matching_marker",
+    "scope": "fleet composition only; sovereign schemas and standalone methods retained"
+  }
 }
-

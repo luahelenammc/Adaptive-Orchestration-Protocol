@@ -45,7 +45,7 @@ Adapters are optional and subordinate. The core remains usable without any model
 
 ## Optional agentic governance
 
-[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) is the validated foundation candidate for the shared fleet-composition method. The existing AOP organ, resource-grant schema, ARG, Dual Yield and packaged references remain in force until coordinated cutover; ordinary AOP does not depend on federation.
+[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns shared fleet composition when both origin manifests publish the matching succession marker. AOP retains the resource-grant schema, ARG, Dual Yield and ordinary routing; standalone AOP does not depend on federation.
 
 The [Federated Agentic Governance organ](agentic/README.md) adds bounded methods for persistent or cross-runtime coordination. AOP owns execution routing and economic grant semantics; Moon Source owns source continuity and transport. ARG and Dual Yield remain conditional. The offline manifest is deliberately conservative (`PARTIAL`); the [published compatibility receipt](agentic/COMPATIBILITY_RECEIPT.md) records the verified release pair (`CONFIRMED`). Recheck live peers before a dependent federation action.
 
