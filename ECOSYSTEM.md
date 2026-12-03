@@ -33,3 +33,5 @@ The [Moon Cortex Federation Atlas](https://github.com/luahelenammc/Moon-Cortex/b
 
 Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion. [Licensing](LICENSING.md) · [Professional context](https://www.luahelena.com.br/ia/?lang=en).
 
+
+For deliberation that may lead to execution, see the [optional routing clarification](agentic/README.md#optional-deliberation-to-execution-route). PRISMA owns deliberative semantics; Moon Agentic owns collective formation and coordination; AOP chooses the actual execution topology and admission. The bridge candidates are not a live runtime.

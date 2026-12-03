@@ -67,3 +67,5 @@ Protocol documentation, adapters and metadata are licensed under **CC BY 4.0**. 
 - [Moon Source context](https://www.luahelena.com.br/moonsource/?lang=en)
 - [Moon Source repository](https://github.com/luahelenammc/Moon-Source)
 
+
+**Optional collective work:** [Deliberation-to-execution routing](agentic/README.md#optional-deliberation-to-execution-route) explains when to keep PRISMA deliberation simulated, delegate actual work with AOP, or coordinate persistent agents through Moon Agentic.
