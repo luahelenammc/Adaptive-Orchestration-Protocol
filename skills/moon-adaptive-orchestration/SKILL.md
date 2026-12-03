@@ -43,3 +43,5 @@ Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial 
 
 When persistent or cross-runtime coordination materially helps, consult the bundled agentic references under references/agentic/. AOP owns routing and economic grants; Moon Source owns source continuity and transport envelopes. Dual Yield only produces an uncommitted proposal for the acknowledged canonical ARG writer. It creates no triggers, scheduler, background execution, permissions, or deployed fleet. Treat the staged federation manifest as PARTIAL until read-only peer verification succeeds.
 
+
+For a candidate output of PRISMA or adaptive collective formation by Moon Agentic, consult `references/agentic/README.md` (optional deliberation-to-execution route). Logical seats are not compute workers. Admit only separately authorized useful work; hold incompatible dependencies and preserve standalone routing.
