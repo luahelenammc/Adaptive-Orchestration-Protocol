@@ -43,6 +43,15 @@ For straightforward work, the core asks for a proportional placement pass. For s
 
 Adapters are optional and subordinate. The core remains usable without any model-specific adapter. Model, product, API, availability, pricing and allowance claims are dated evidence and must be rechecked when they could change a material route.
 
+## Candidate under review
+
+| Candidate artifact | Version | Scope |
+|---|---:|---|
+| [AOP core](ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | 6.10 | Candidate; preserves the 6.9 routing laws and adds a dated runtime adapter |
+| [ChatGPT Runtime adapter](adapters/ADAPTIVE_ORCHESTRATION_CHATGPT_RUNTIME_ADAPTER.md) | 1.0 | Dot, Work, Codex Cloud/Local, continuity, event and evidence boundaries |
+
+The current accepted release remains 6.9 until independent postflight and release acceptance. Candidate packages are review artifacts, not a native ChatGPT integration or an installed skill.
+
 ## Optional agentic governance
 
 [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns shared fleet composition when both origin manifests publish the matching succession marker. AOP retains the resource-grant schema, ARG, Dual Yield and ordinary routing; standalone AOP does not depend on federation.
@@ -51,8 +60,8 @@ The [Federated Agentic Governance organ](agentic/README.md) adds bounded methods
 
 ## Downloads
 
-- [Composite protocol ZIP](downloads/adaptive-orchestration-protocol.zip) contains the core, four adapters, two linked ARG documents, and essential agentic organ documentation and contracts.
-- [moon-adaptive-orchestration Agent Skill ZIP](downloads/skills/moon-adaptive-orchestration.zip) preserves the existing skill slug and includes the core, four adapters, both linked ARG documents, and essential agentic organ documentation and contracts for offline use. A source update does not install or replace a native skill automatically.
+- [Composite protocol ZIP](downloads/adaptive-orchestration-protocol.zip) contains the core, five adapters, two linked ARG documents, and essential agentic organ documentation and contracts.
+- [moon-adaptive-orchestration Agent Skill ZIP](downloads/skills/moon-adaptive-orchestration.zip) preserves the existing skill slug and includes the core, five adapters, both linked ARG documents, and essential agentic organ documentation and contracts for offline use. A source update does not install or replace a native skill automatically.
 - [Release and projection procedure](docs/RELEASE_AND_PROJECTIONS.md) describes package checks and downstream compatibility.
 
 The files above are generated from this repository. Their member lists, hashes, references and deterministic build are checked by the included scripts and CI workflow.

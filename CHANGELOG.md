@@ -3,6 +3,13 @@
 
 # Changelog
 
+## 6.10 candidate — 2026-12-08
+
+- Add a dated ChatGPT Runtime Adapter for Dot, Work, Codex Cloud/Local, task continuity, event triggers and evidence boundaries; keep product facts subordinate and conditional.
+- Formalize no new core law for heterogeneous execution, continuity or resource topology where AOP 6.9 already provides the governing rules.
+- Carry forward the optional deliberation-to-execution clarification from the existing PR #12 work; preserve the 6.9 release as the latest accepted public version until postflight.
+- Add adapter structure checks and regenerate deterministic composite and skill packages. No account access, live task, schedule, integration, entitlement or savings claim is made.
+
 ## 6.9 — 2026-12-01
 
 - Add the optional Federated Agentic Governance organ and explicit AOP/Moon Source responsibility boundary.

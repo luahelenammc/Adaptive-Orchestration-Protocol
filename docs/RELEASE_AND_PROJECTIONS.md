@@ -17,7 +17,9 @@ python scripts/build_packages.py --check
 python scripts/validate.py
 ```
 
-The composite ZIP contains the core, four adapters, linked ARG references, and the essential agentic entrypoint, manifest, contract, method documents, and synthetic fixture in documented archive paths. The skill ZIP keeps the `moon-adaptive-orchestration` slug, includes its declared references, source hashes, `PROVENANCE.json` and CC BY 4.0 text, and can be used for manual replacement. It does not install a native personal skill.
+The composite ZIP contains the core, five adapters, linked ARG references, and the essential agentic entrypoint, manifest, contract, method documents, and synthetic fixture in documented archive paths. The skill ZIP keeps the `moon-adaptive-orchestration` slug, includes its declared references, source hashes, `PROVENANCE.json` and CC BY 4.0 text, and can be used for manual replacement. It does not install a native personal skill.
+
+The 6.10 candidate keeps 6.9 as the latest accepted release until independent postflight and release acceptance. Candidate packages declare `release_candidate`; citation metadata remains on the accepted release.
 
 CI runs the same deterministic build check and validation. No workflow writes to Moon Source or the website. Release changes are promoted there through an independently reviewed PR and a readback receipt.
 

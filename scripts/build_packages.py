@@ -13,6 +13,7 @@ ADAPTERS = [
     "adapters/ADAPTIVE_ORCHESTRATION_GPT6_SOL_LUNA_ADAPTER.md",
     "adapters/ADAPTIVE_ORCHESTRATION_GPT6_TERRA_ADAPTER.md",
     "adapters/ADAPTIVE_ORCHESTRATION_GROK_BOT_ADAPTER.md",
+    "adapters/ADAPTIVE_ORCHESTRATION_CHATGPT_RUNTIME_ADAPTER.md",
 ]
 GOVERNANCE_DOCS = [
     "docs/ADAPTIVE_RESOURCE_GOVERNANCE.md",
@@ -68,8 +69,8 @@ def skill_bytes() -> bytes:
     hashes = {name: hashlib.sha256(data).hexdigest() for name,data in refs.items()}
     provenance = {
         "source_repository": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol",
-        "source_version": "6.9",
-        "release_status": "current_public_release",
+        "source_version": "6.10",
+        "release_status": "release_candidate",
         "canonical_path": CORE,
         "included_reference_sha256": hashes,
         "creator": "Lua Helena Moon Martins Cardoso (Moon)",
