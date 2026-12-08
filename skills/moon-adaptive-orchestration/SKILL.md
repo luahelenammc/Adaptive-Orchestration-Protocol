@@ -43,3 +43,9 @@ Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial 
 
 When persistent or cross-runtime coordination materially helps, consult the bundled agentic references under references/agentic/. AOP owns routing and economic grants; Moon Source owns source continuity and transport envelopes. Dual Yield only produces an uncommitted proposal for the acknowledged canonical ARG writer. It creates no triggers, scheduler, background execution, permissions, or deployed fleet. Treat the staged federation manifest as PARTIAL until read-only peer verification succeeds.
 
+
+For a candidate output of PRISMA or adaptive collective formation by Moon Agentic, consult `references/agentic/README.md` (optional deliberation-to-execution route). Logical seats are not compute workers. Admit only separately authorized useful work; hold incompatible dependencies and preserve standalone routing.
+
+## ChatGPT runtime adapter
+
+For product-sensitive routing across ChatGPT Chat, Dots, Work and Codex, consult `references/adapters/ADAPTIVE_ORCHESTRATION_CHATGPT_RUNTIME_ADAPTER.md`. Distinguish documented capability from host-observed access and verified execution. A prepared Codex Cloud environment is not a task or local-computer permission; do not infer shared allowance, task continuity, event authorization or savings from product labels.
