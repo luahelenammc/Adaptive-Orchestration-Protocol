@@ -18,7 +18,7 @@ def route(*, direct=False, available=False, authorized=False, environment=False,
 
 def continuity(*, compatible, recoverable, base_current, mandate, conflict,
                durable, same_task=True, verified_checkpoint=True):
-    if not mandate or conflict or not base_current:
+    if not mandate or conflict or not base_current or not compatible:
         return "RECONCILE"
     if compatible and recoverable and same_task and verified_checkpoint:
         return "RESUME"
@@ -56,7 +56,7 @@ def multipool(bindings, receipts, debits, *, independent_pairs=(), eligible=True
     # Unresolved overlap is not independence. An independently proven third pool can proceed.
     pairs = {frozenset(x) for x in independent_pairs}
     known = set(groups)
-    unknown = {k for k in out}
+    unknown = {"unresolved-route:" + k for k in out}
     for pool, items in groups.items():
         if None in items:
             out[pool] = ("HOLD_CONFLICTING_DEBIT", None)

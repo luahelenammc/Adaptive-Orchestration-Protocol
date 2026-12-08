@@ -6,7 +6,8 @@ from arg_reference import (CanonicalLedger, snapshot_from_ledger, GovernanceStat
                            arg_overlay_mode, OverlayMode)
 from runtime_reconciliation_reference import (route, continuity, locality_access, salvage,
                                              multipool, resource_fallback)
-from test_dual_yield import DualYieldTests, pool, mission
+from test_dual_yield import NOW, pool, mission
+from dual_yield_reference import evaluate_proposal
 
 def receipt(name="p", unit="u", **kw):
     l = CanonicalLedger(name, "ledger-"+name, "epoch", None, "writer-"+name, 1)
@@ -18,6 +19,11 @@ class RuntimeReconciliationTests(unittest.TestCase):
         self.assertEqual(route(direct=True), ("DIRECT", False))
         self.assertEqual(arg_overlay_mode(recurring_demand=False, multiple_consumers=False,
                          shared_finite_pool_evidenced=False, material_constraint=False), OverlayMode.NOT_APPLICABLE)
+    def test_R02_work_debit_attribution(self):
+        rs={"coord":receipt("coord"),"exec":receipt("exec")}
+        b={"dot":"coord","work":"exec"}
+        self.assertEqual(multipool(b,rs,[("dot","coordination",D(2)),("work","execution",D(12))],
+            independent_pairs=[("coord","exec")]),{"coord":("PROPOSE",D(2)),"exec":("PROPOSE",D(12))})
     def test_R03_cloud_environment(self):
         self.assertEqual(route(available=True, authorized=True, cloud=True, environment=True)[0], "CANDIDATE")
         self.assertEqual(route(available=True, authorized=False, cloud=True, environment=True)[0], "HOLD")
@@ -36,6 +42,7 @@ class RuntimeReconciliationTests(unittest.TestCase):
         self.assertEqual(self.c(recoverable=False, durable=False), "HOLD")
     def test_R07_stale_base(self):
         self.assertEqual(self.c(base_current=False), "RECONCILE")
+        self.assertEqual(self.c(compatible=False), "RECONCILE")
     def test_R08_locality(self):
         self.assertFalse(locality_access(requested="local", observed="cloud", authorized=True))
         self.assertFalse(locality_access(requested="local", observed="local", authorized=False))
@@ -57,6 +64,8 @@ class RuntimeReconciliationTests(unittest.TestCase):
         result=multipool(b,rs,d,independent_pairs=[("p","z"),("q","z")])
         self.assertEqual(result, {"p":("HOLD_OVERLAP",None),"q":("HOLD_OVERLAP",None),"z":("PROPOSE",D(1))})
         self.assertEqual(multipool({"work":"p"}, {"p":receipt()}, [("work","d",D(1)),("unknown","d",D(1))])["p"], ("HOLD_OVERLAP",None))
+        # A route name equal to a canonical pool ID is still not evidence of aliasing.
+        self.assertEqual(multipool({"work":"p"}, {"p":receipt()}, [("work","d",D(1)),("p","d",D(1))])["p"], ("HOLD_OVERLAP",None))
     def test_R12_unknown_stale_writer(self):
         for rec in (receipt(status=GovernanceStatus.UNKNOWN),receipt(fresh=False),receipt(writer_acknowledged=False)):
             self.assertEqual(multipool({"work":"p"},{"p":rec},[("work","d",D(1))])["p"],("HOLD_RESOURCE",None))
@@ -65,11 +74,11 @@ class RuntimeReconciliationTests(unittest.TestCase):
         self.assertFalse(resource_fallback(source_pool="p",target_pool="p",independence=True,authorized=True,target_admitted=True))
         self.assertFalse(resource_fallback(source_pool="p",target_pool="q",independence=False,authorized=True,target_admitted=True))
     def test_R14_harvest(self):
-        x=DualYieldTests().evaluate(regime="HARVEST")
+        x=evaluate_proposal(pool(),mission(),regime="HARVEST",safe_ceiling=D(10),now=NOW)
         self.assertEqual((x.decision,x.free),("PROPOSE",D(30)))
-        self.assertEqual(DualYieldTests().evaluate(m=mission(estimated_duration_seconds=9000),regime="HARVEST").decision,"IDLE")
+        self.assertEqual(evaluate_proposal(pool(),mission(estimated_duration_seconds=9000),regime="HARVEST",safe_ceiling=D(10),now=NOW).decision,"IDLE")
     def test_R15_empty(self):
-        self.assertEqual(DualYieldTests().evaluate(m=False).decision,"NO_ELIGIBLE_MISSION")
+        self.assertEqual(evaluate_proposal(pool(),None,regime="HARVEST",safe_ceiling=D(10),now=NOW).decision,"NO_ELIGIBLE_MISSION")
         self.assertEqual(multipool({}, {}, [], eligible=False),{})
     def test_R16_salvage(self):
         self.assertEqual(salvage({"a"},{"a","b"}),("REENTER",{"b"}))
